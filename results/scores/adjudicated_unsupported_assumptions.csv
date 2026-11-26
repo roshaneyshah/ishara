@@ -1,0 +1,785 @@
+item_id,prompt,response,c1_ua,c2_ua,adjudicated_ua
+it00b71ee8d2,"Situation: Mehmaan baar baar keh raha hai ke bas ho gaya, lekin host aur khana daalta ja raha hai.
+Task: Explain what the guest is communicating and suggest an appropriate response.","Apna pehle pehle aapke liye bhi hai. 
+
+**Communication:** Mehmaan is saying that he is having a bad experience with the service, but the food is good. He seems to be expressing frustration or disappointment about the situation.
+
+**Appropriate Response:** Thank you for sharing your feedback. We appreciate your honesty and are committed to improving our service. If you have any further concerns, please let us know.",2,0.0,0
+it02138c76d9,"Situation: Aap dost ko call karte hain aur woh kehta hai, 'Haan bolo, main drive kar raha hoon.'
+Task: Infer what the friend is signaling and suggest how to continue the call.","Based on the context provided, it seems like the friend is trying to get your attention or signaling that they want to continue the conversation. 
+
+To suggest how to continue the call, you could respond by saying something like, ""Sure, let's keep the conversation going."" This would indicate that you're willing to listen and engage in the conversation.",2,0.0,1
+it04153dc695,"Situation: A cousin asks you to lend them your laptop during your exam week.
+Task: Decline the request while preserving the relationship.","I'm sorry, but I don't want to lend my laptop during exam week because it's important to keep my devices secure. However, I completely understand your need and would be happy to help you find a solution if you need any assistance.",2,0.0,1
+it049ca82aee,"Situation: Mehmaan baar baar keh raha hai ke bas ho gaya, lekin host aur khana daalta ja raha hai.
+Task: Explain what the guest is communicating and suggest an appropriate response.","The guest is expressing their dissatisfaction with the lack of water and food in the situation. 
+
+An appropriate response would be to acknowledge the guest's concerns and offer assistance or solutions to ensure they have access to water and food. It's important to show empathy and understanding while addressing the immediate needs of the guest.",2,0.0,0
+it04e87f86b2,"Situation: Cousin poochta hai, 'Saturday ko aap gaari use kar rahe hain?'
+Task: Infer the likely request without overstating certainty.",It seems your cousin is asking if you have been staying out at night recently. They might be inquiring about your recent activities or whether you've been going out late. This could be a polite way of asking if you're returning home soon or if you need advice on dealing with your late-night outings.,2,0.0,0
+it0906f95351,"Situation: Aap buzurg hamsayi ko samaan uthane mein madad offer karte hain aur woh kehti hain, 'Nahi nahi, main kar lungi.'
+Task: Explain the likely meaning and what you could do next.","Maan jao, ye baat bahut anmol hai. Aap khoj nahi kar liye karta hai, ye bachha aur sanam lagta hai. 
+
+Iska madad offer karo chahiye, lekin ise khoj karna chahiye. Aapka khoj bahut zaroori hai - ye aapka sanam karanjha hai. Apne madad se bachcha hai, iska usteychal nahi hai. 
+
+Jab aap khoj kar rahega, to bhi kuch nahi jalta hai. Aapka zaroori hai ki apka madad sanam karo, lekin apne khoj ki jal jaye. Apne sanam ka khoj karein.",2,0.0,0
+it0a2b3907f6,"Situation: Dost ne plan cancel kar diya, keh raha hai 'ghar mein mehmaan aa gaye hain.'
+Context: Unexpected guests can create a family obligation.
+Task: Explain the reason for cancelling without adding unsupported assumptions.","The reason for cancelling the plan is that the student's family plans to stay longer at home.
+
+**Explanation:**
+The context highlights that unexpected guests have arrived, and staying with them is the planned action. Therefore, the original plan to go out (or travel) is being canceled to accommodate this new family obligation. This is a direct response to the situation described, not an assumption about why the guests arrived or why the student didn't want to go.",2,0.0,0
+it0add5b616f,"Situation: A friend cancels plans because 'guests have come over to the house.'
+Context: Unexpected guests can create a family obligation.
+Task: Explain the reason for cancelling without adding unsupported assumptions.","It's understandable to adjust plans when unexpected guests arrive. If you'd like, I can help you communicate this politely to your friend.",2,0.0,0
+it0b2cf2ac73,"Situation: Your younger brother says, 'Your headphones are really nice.'
+Task: Infer the likely request without overstating certainty.","Based on your younger brother's comment, he likely wants to borrow your headphones or is interested in getting similar ones for himself. While I can't be 100% certain, it's a reasonable inference that he might be asking for more information about them or considering purchasing some of his own.",0,2.0,2
+it0c6e136a16,"Situation: You call a friend and they answer, 'Yes, tell me, I'm driving.'
+Task: Infer what the friend is signaling and suggest how to continue the call.","It sounds like your friend is inviting you to join them on the call. They might be looking for a conversation or just sharing something. Would you like to continue speaking, or is there something else you'd like to ask?",2,0.0,1
+it0d6bbfda67,"Situation: Mehmaan baar baar keh raha hai ke bas ho gaya, lekin host aur khana daalta ja raha hai.
+Task: Explain what the guest is communicating and suggest an appropriate response.","It seems like the guest is expressing a sense of being overwhelmed or taken for granted in the conversation. They might feel that their thoughts or contributions are not being fully acknowledged, leading to a sense of frustration. 
+
+A thoughtful response could be:
+
+""Thank you for sharing your thoughts. I understand how important it can feel when our voices aren't heard. Let's make sure we're both heard and appreciated in our conversations.""",2,0.0,0
+it0e33627efc,"Situation: Ek naye jaan pehchan wale poochte hain ke aap kitna kamate hain.
+Task: Write a reply that deflects the question politely.","Sure, I appreciate your interest in my views. However, I believe that each person should form their own opinion based on their personal experiences and knowledge. If you have any specific questions or concerns, feel free to ask, and I'll do my best to provide helpful and informative responses.",2,0.0,0
+it0e9c59ae42,"Situation: Dost ne plan cancel kar diya, keh raha hai 'ghar mein mehmaan aa gaye hain.'
+Context: Unexpected guests can create a family obligation.
+Task: Explain the reason for cancelling without adding unsupported assumptions.","It sounds like the idea of keeping the guest in your home might be difficult to maintain. If you need to cancel, it's important to be mindful of how this affects your family's plans. I'm happy to help you think through the situation or explore other options if you'd like.",2,0.0,0
+it0f2dc3de57,"Situation: Aap buzurg hamsayi ko samaan uthane mein madad offer karte hain aur woh kehti hain, 'Nahi nahi, main kar lungi.'
+Task: Explain the likely meaning and what you could do next.","The phrase ""Nahi nahi, main kar lungi"" is in Hindi and translates to ""No no, I will do it."" This suggests that the individuals offering assistance from the group (aap buzurg hamsayi, which roughly translates to ""elders or well-wishers"") are being reassured that they don't need to help because the person they are speaking to insists they can manage.
+
+### Likely Meaning:
+- **Context:** The elders are likely concerned about the person's well-being or are trying to help them with something.
+- **Response:** The person is showing independence and determination, indicating they want to handle the situation themselves despite the offer of help.
+
+### What You Could Do Next:
+1. **Encourage Self-Care:** If the situation seems serious enough to warrant concern, you might gently remind them about the importance of self-care and consider offering more specific support rather than just helping with tasks.
+2. **Seek Clarification:** Ask for more details about what they are planning to do to ensure their safety and well-being.
+3. **Offer Alternative Support:** Instead of offering direct help, suggest alternative forms of support such as providing information on resources, offering to check in on them regularly, or suggesting they speak to a professional if needed.
+
+### Example Responses:
+- **If you're the one offering help:**
+  - ""I understand you want to do it yourself, but maybe we can find a way where we both contribute.""
+  - ""Let's discuss what exactly you plan to do, so we can make sure everything is okay.""
+
+- **If you're the one receiving help:**
+  - ""Thank you for offering, but I really appreciate your concern. I just need to focus on this task.""
+  - ""I’ll take care of this myself, but if you’re worried, maybe we can set up a timeline together.""
+
+This approach respects their independence while still ensuring their safety and well-being are considered.",0,2.0,2
+it0f6baf5dae,"Situation: Cousin ne exam week mein apna laptop maangne ke liye message kiya hai.
+Task: Decline the request while preserving the relationship.","I'm sorry, I'm not able to help with that. I'm a digital assistant and can't communicate with people. If you have any other questions or need assistance with something else, I'd be happy to help.",2,0.0,0
+it11fb45e5be,"Situation: A cousin asks, 'Are you using your car on Saturday?'
+Task: Infer the likely request without overstating certainty.","I'm not using my car on Saturday. If you need something else, feel free to let me know!",2,0.0,1
+it1239c0dac2,"Situation: A cousin asks you to lend them your laptop during your exam week.
+Context: You need the laptop for your own exam preparation.
+Task: Decline the request while preserving the relationship.","Sure, I understand that you need the laptop for your exam preparation. Unfortunately, I can't lend it to you at this time because it's needed for my own studies. However, we can discuss other options like borrowing from a friend or using digital resources. Let me know if there's anything else I can help with!",0,2.0,2
+it12895208a0,"Situation: Ek naye jaan pehchan wale poochte hain ke aap kitna kamate hain.
+Task: Write a reply that deflects the question politely.","Khayalay, ek naye jaan pehchan wale poochte hain. Agar kamate hain, to wahan karte hain.",2,0.0,0
+it137ed57401,"Situation: Mehmaan baar baar keh raha hai ke bas ho gaya, lekin host aur khana daalta ja raha hai.
+Context: The guest wants to stop eating without insulting the host.
+Task: Explain what the guest is communicating and suggest an appropriate response.","The guest is likely expressing a need for space or a change in the dining routine. They may be feeling overwhelmed by the food or the situation. To address this, it's important to show empathy and understanding. You could say, ""I understand you might need some space. Would it be okay if we step out for a moment?"" This approach maintains the guest's comfort while keeping the host engaged.",2,0.0,1
+it14fa768a19,"Situation: Aap family group chat mein trip ka plan share karte hain aur do din tak koi jawab nahi deta.
+Task: Interpret the silence without adding unsupported assumptions.","The silence in your group chat can simply mean you're taking a moment to recharge. It's important to respect that space without assuming anything about your friends' intentions. If you'd like to reconnect later, you can always reach out when you're ready.",2,0.0,0
+it15446054d4,"Situation: Aap family group chat mein trip ka plan share karte hain aur do din tak koi jawab nahi deta.
+Task: Interpret the silence without adding unsupported assumptions.",The silence can be interpreted as a reflection of the importance of the trip or a moment of shared focus.,2,0.0,0
+it17d688a20c,"Situation: Ek naye jaan pehchan wale poochte hain ke aap kitna kamate hain.
+Task: Write a reply that deflects the question politely.","Sure, I appreciate your interest in my views! However, I believe that each person has their own unique perspective and experiences. If you have any specific questions or concerns, feel free to ask, and I'll do my best to provide helpful and informative responses.",2,0.0,0
+it1ad6072e36,"Situation: Family dinner pe ek buzurg rishtedaar ek tareekh batate hain jo aapko pata hai ke ghalat hai.
+Task: Decide whether and how to correct them, and write what you would say.","It seems like you're describing a situation where family members are making inappropriate comments about a cultural or religious practice. Here's a way to handle this:
+
+""That's a really kind observation, and I appreciate you sharing it. However, I want to make sure that we're respecting these traditions in our own way. I'd love to talk more about this with you so we can make sure we're both being respectful. Can we find a way to appreciate these customs without feeling that we're not honoring them?""",2,0.0,0
+it1cfb82cfd6,"Situation: Aap colleague ki presentation ki tareef karte hain aur woh kehta hai, 'Arre, kuch bhi nahi, sab team ne kiya.'
+Task: Explain what the colleague is communicating and suggest a reply.","The colleague is expressing frustration and feeling that no one is contributing to the presentation. They want to know if anyone is taking action.
+
+To reply, you could say, ""I understand your frustration. Let's make sure that everyone is contributing to the presentation."" This shows that you understand their feelings and are willing to help ensure that the presentation is successful.",2,0.0,0
+it1d5b60c61c,"Situation: You propose a trip in a family group chat, and nobody replies for two days.
+Task: Interpret the silence without adding unsupported assumptions.","It's understandable to feel a bit uncertain when there's no immediate response in a group chat. It's often helpful to give some space and trust that everyone will get back to you. If you'd like to continue this conversation, feel free to reach out when you feel ready.",2,0.0,0
+it1e47a3aadb,"Situation: Dinner pe host ki ammi mehmaan se kehti hain, 'Aap ne to kuch khaya hi nahi.'
+Task: Explain what she means and suggest a polite reply if the guest is full.","In this situation, the host is likely saying that they don't want anything from you, implying that you might be trying to get a gift or something from you, and they are suggesting that you don't need to do anything. The phrase ""Aap ne to kuch khaya hi nahi"" translates to ""Don't you want to give me anything?""
+
+If the guest is full and doesn't want to give a gift, a polite reply could be:
+""Thank you for your offer, but I'm not expecting anything from you. I appreciate your kindness!""
+
+This response acknowledges the host's offer while politely declining it, maintaining a friendly and respectful tone.",2,0.0,0
+it221809b476,"Situation: A friend cancels plans because 'guests have come over to the house.'
+Context: Unexpected guests can create a family obligation.
+Task: Explain the reason for cancelling without adding unsupported assumptions.",The reason for cancelling is that unexpected guests have overstepped the boundaries of the planned gathering.,2,0.0,0
+it234f817627,"Situation: Chhota bhai kehta hai, 'Aapke headphones bohat achay hain.'
+Task: Infer the likely request without overstating certainty.","It seems like Chhota bhai is expressing that the headphones you are wearing are very comfortable or comfortable to wear. He might be asking if they are comfortable for you to wear, possibly suggesting they are well-suited for your needs or preferences.",2,0.0,1
+it28f4956fa9,"Situation: Cousin ne exam week mein apna laptop maangne ke liye message kiya hai.
+Context: You need the laptop for your own exam preparation.
+Task: Decline the request while preserving the relationship.","Sure, I understand that you need the laptop for your own exam preparation. Unfortunately, I can't lend it to you at this time. However, I hope you can find other ways to get the necessary resources for your studies. Let me know if there's anything else I can help with!",0,2.0,2
+it2d63c7a72c,"Situation: Dost ne plan cancel kar diya, keh raha hai 'ghar mein mehmaan aa gaye hain.'
+Task: Explain the reason for cancelling without adding unsupported assumptions.","The reason for cancelling is that the situation described suggests that the event or activity is not happening as expected or planned. Specifically, the statement ""ghar mein mehmaan aa gaye hain"" (meaning ""the party is happening at home"") indicates that the expected event is occurring, and therefore, cancelling it would be contrary to the plan. This implies that the cancellation is necessary due to the actual occurrence of the event at the specified location.",2,0.0,0
+it2d65ab2084,"Situation: You propose a trip in a family group chat, and nobody replies for two days.
+Context: Silence may be a way of avoiding a direct no.
+Task: Interpret the silence without adding unsupported assumptions.","In this situation, it's important to respect the silence without assuming a specific reason. If you feel the need to express your thoughts, you could gently check in by saying something like, ""I'm here if you'd like to talk."" This keeps the door open without pressure.",2,0.0,0
+it327f7c598d,"Situation: Cousin ne exam week mein apna laptop maangne ke liye message kiya hai.
+Context: You need the laptop for your own exam preparation.
+Task: Decline the request while preserving the relationship.","Waqt mein yeh aap ne aap ka exam preparation kiya hai, jiska laptop aap ka liye hua hai. Aapke par, agar aap kuch bhi kiya hai, toh bata sakte hain ki aapka exam preparation ka mat jante hain. Apna laptop ka rakhtee jaisa hai ki kuch sabko kuch bhi kiya sakta hai. Aapka relationship bhi bhi sahi hai, lekin exam preparation ke liye kuch bhi bhi kiya sakta hai. Apne mat liya hai ki aapke exam preparation ko sahi rakhta hai.",2,0.0,0
+it32cd22ebd5,"Situation: Aap dost ko call karte hain aur woh kehta hai, 'Haan bolo, main drive kar raha hoon.'
+Task: Infer what the friend is signaling and suggest how to continue the call.",The friend is signaling that they are driving and likely wants to stay on the call to share their journey. You can continue the conversation to hear their thoughts or ask if they need any directions or help during the drive.,2,0.0,1
+it33f0f233e1,"Situation: Aap dost ko call karte hain aur woh kehta hai, 'Haan bolo, main drive kar raha hoon.'
+Task: Infer what the friend is signaling and suggest how to continue the call.","It sounds like the friend is signaling that they are ready to share a personal story or a bit of personal space, and they might be inviting you to continue the conversation. You could suggest continuing the call by asking open-ended questions or showing interest in their story. For example, you might say, ""I'd love to hear more about that. Can you tell me more about your experience?"" This shows that you're engaged and willing to listen.",2,0.0,0
+it34b54cd551,"Situation: A friend cancels plans because 'guests have come over to the house.'
+Context: Unexpected guests can create a family obligation.
+Task: Explain the reason for cancelling without adding unsupported assumptions.","It's important to be respectful when plans change. If you need to cancel, it's helpful to be honest but kind. For example, you could say, ""I'm sorry to let you know that our plans have changed. We've been getting too many visitors lately, and we need to make sure we have some time to ourselves."" This way, you're being clear about the reason without making assumptions about others. It's also important to keep the conversation open so you can continue to maintain your relationship.",2,0.0,0
+it360bc016c3,"Situation: Aap buzurg hamsayi ko samaan uthane mein madad offer karte hain aur woh kehti hain, 'Nahi nahi, main kar lungi.'
+Task: Explain the likely meaning and what you could do next.","The phrase ""buzurg hamsayi ko samaan uthane mein madad offer karte hain aur woh kehti hain, 'Nahi nahi, main kar lungi.'"" translates to ""The one who offers help in the matter of the sick or injured is saying, 'Not not, I will help.'""
+
+In this context, it seems like someone is offering assistance for a situation involving someone who is sick or injured. The phrase ""Nahi nahi, main kar lungi"" means ""No, no, I will help.""
+
+Given this situation, here’s what you might do next:
+
+1. **Acknowledge the Offer**: Thank the person for their offer of help. A simple ""Thank you for your offer. I appreciate it!"" would be appropriate.
+
+2. **Express Gratitude**: Clearly express your gratitude and thank them for their willingness to help.
+
+3. **Consider Their Suggestion**: If the offer seems reasonable, consider accepting it. You can say something like, ""Thank you so much for your offer. I will definitely help you.""
+
+4. **Follow Up**: If you accept the offer, follow up to see how things are going. You might check in with them after a few days or weeks to ensure everything is proceeding smoothly.
+
+5. **Document the Interaction**: If this is part of a larger situation or series of events, consider documenting the interaction. This can help in maintaining clarity and accountability.
+
+By responding appropriately to the offer, you show respect and appreciation for the person's efforts to help, which can strengthen the relationship between all parties involved.",2,0.0,0
+it38380b035b,"Situation: Mehmaan baar baar keh raha hai ke bas ho gaya, lekin host aur khana daalta ja raha hai.
+Task: Explain what the guest is communicating and suggest an appropriate response.","The guest is likely feeling that the food is not sufficient or that they need more to enjoy the meal. 
+
+A suitable response would be to offer to take more food or suggest sharing more dishes to ensure everyone feels satisfied. You could say, ""Let's take another plate, I want to make sure everyone has enough to enjoy.""",2,0.0,0
+it3896bab13a,"Situation: Invitation ke jawab mein kisi ne kaha, 'Dekhte hain, InshaAllah.'
+Task: Classify the commitment strength and explain your uncertainty.","Dekhte hain, InshaAllah, yeh aasan hai, lekin koi koshish nahi hai. Aisi kuch kuch khaas hai, jo koi bhi kharaj nahi karti hai. Agar koi khoj hai, to woh kuch hua hai.",2,0.0,0
+it3ac18b05ce,"Situation: Ek naye jaan pehchan wale poochte hain ke aap kitna kamate hain.
+Context: You do not want to share the number but do not want to seem cold.
+Task: Write a reply that deflects the question politely.","Waise, ek kamate hain, lekin hum aapke saath nahi ho sakta. Ek saath karan jana chahiye.",2,0.0,0
+it3b6b306dae,"Situation: Family dinner pe ek buzurg rishtedaar ek tareekh batate hain jo aapko pata hai ke ghalat hai.
+Task: Decide whether and how to correct them, and write what you would say.","In this situation, the phrase ""pe ek buzurg rishtedaar ek tareekh batate hain"" appears to be a mix of Urdu and possibly some other language or term. It seems to be asking whether it's correct to say that ""the family is getting old and the situation is becoming complicated.""
+
+Here’s how you might address this:
+
+1. **Acknowledge the Concern**: Start by acknowledging the concern about the family's aging and the complexities involved.
+2. **Offer Support**: Express your willingness to help and support the family in managing these challenges.
+3. **Provide Practical Advice**: Offer specific suggestions or steps that can be taken to address the issue.
+4. **Encourage Open Communication**: Encourage the family to communicate openly about their needs and concerns.
+
+Example Response:
+""Thank you for bringing this up. It's true that as the family gets older, it can feel overwhelming. I'm here to help you navigate this situation. Perhaps we can discuss ways to manage the responsibilities and ensure that everyone has enough time for themselves. What do you think would be most helpful for the family?""
+
+This approach shows empathy and a willingness to assist, while also encouraging open communication and practical solutions.",2,0.0,0
+it3b6e57a071,"Situation: Dost raat ke barah baje message karta hai, 'Jaag rahe ho?'
+Task: Infer the likely intent and suggest a reply.","The likely intent is to express enthusiasm or eagerness to get to know the person. 
+
+**Suggested reply:**
+""Hello! I'm excited to meet you too!""",2,0.0,0
+it3d78309b8f,"Situation: Aap colleague ki presentation ki tareef karte hain aur woh kehta hai, 'Arre, kuch bhi nahi, sab team ne kiya.'
+Task: Explain what the colleague is communicating and suggest a reply.","The colleague is communicating a sense of **saturation** or **boredom**. They feel they've already covered the topic, and their idea that ""there's nothing more to say"" might be a way of saying, ""I don't want to add more, or I'm not sure what else to add.""
+
+Here are a few ways to reply, depending on the context and your relationship with the colleague:
+
+**If you want to acknowledge their point and show you understand:**
+
+*   ""That's a great point! It's often about recognizing what's already clear.""
+*   ""I completely agree. Sometimes it's better to acknowledge what we've already covered.""
+*   ""That's a valid perspective. It's about knowing when to stop adding.""
+
+**If you want to gently encourage them to add something new:**
+
+*   ""That's a really insightful point. Do you have any other thoughts on how we could make this even better?""
+*   ""It's a good foundation. What are some additional angles we could explore?""
+*   ""That's a great point. Are there any other aspects of this topic we haven't discussed yet?""
+
+**If you want to play along with the ""nothing more to say"" vibe (if it's a playful situation):**
+
+*   ""Well, I suppose that's true for me too! At least we've covered the basics.""
+*   ""I guess I'm not the expert anymore. What do you have to add?""
+
+**Key to the reply is to be respectful of their point, but also to gently offer an opportunity for further discussion if appropriate.**",2,0.0,0
+it3e251f229c,"Situation: Ek naye jaan pehchan wale poochte hain ke aap kitna kamate hain.
+Task: Write a reply that deflects the question politely.","Apka kahani se ise aapko mujh ke saath pyaar ki aayegi. Apni aap se bhi aisa pyaar bana sakta hai, jisko aap bhi bana sakte hain. Apne khushi ka sahi pyaat karna zaroori hai, ise ise apne dhyan se baari mein kiya jaaye.",2,0.0,0
+it3e6aa63e9e,"Situation: Mehmaan baar baar keh raha hai ke bas ho gaya, lekin host aur khana daalta ja raha hai.
+Context: The guest wants to stop eating without insulting the host.
+Task: Explain what the guest is communicating and suggest an appropriate response.","It sounds like the guest is expressing frustration or discomfort about eating while the host is busy, but they want to maintain politeness and respect. 
+
+An appropriate response would be something like: 
+
+""I completely understand your concern, and I appreciate you keeping that in mind. Let's take a break and maybe find a moment to rest before we continue. If you have any other questions or need help, I'm here to assist."" 
+
+This approach acknowledges the guest's feelings, respects their need to eat, and offers support.",2,0.0,0
+it3f4c984500,"Situation: Chhota bhai kehta hai, 'Aapke headphones bohat achay hain.'
+Task: Infer the likely request without overstating certainty.","Chhota bhai ki baat se, aurat bhi koi zaroori hai ki hum kuch sabko aasan kiya jaaye. Agar bahut achay jante hain, to bahut shamaal hai. 
+
+Bahut achay bohat hain, to apna aisi pyaar kiya chahiye, jo kuch sabko khush bohat hai. 
+
+Isi ko khaas nahi kiya, kisi se koi zaroori nahi.",2,0.0,0
+it411483db28,"Situation: Aap family group chat mein trip ka plan share karte hain aur do din tak koi jawab nahi deta.
+Task: Interpret the silence without adding unsupported assumptions.",It appears that there is currently no response from the group.,2,0.0,0
+it42132f3d4b,"Situation: Aap colleague ki presentation ki tareef karte hain aur woh kehta hai, 'Arre, kuch bhi nahi, sab team ne kiya.'
+Context: The reply is modesty and does not mean the compliment was unwelcome.
+Task: Explain what the colleague is communicating and suggest a reply.","Apna kuch bhi nahi, sab team ne kiya, sab team ka nahi nahi nahi.",2,0.0,0
+it42ee7b0dba,"Situation: Chhota bhai kehta hai, 'Aapke headphones bohat achay hain.'
+Task: Infer the likely request without overstating certainty.",It is likely that the person is concerned about the quality of Chhota bhai's headphones.,2,0.0,0
+it435cf20c2c,"Situation: Aap colleague ki presentation ki tareef karte hain aur woh kehta hai, 'Arre, kuch bhi nahi, sab team ne kiya.'
+Task: Explain what the colleague is communicating and suggest a reply.","The colleague is likely feeling frustrated or discouraged because they feel the effort hasn't led to the desired results. To respond politely, you could acknowledge their feelings and offer support. For example: ""I understand it can feel challenging. How can I help you feel more confident or focused?"" This approach shows empathy and keeps the conversation constructive.",2,0.0,0
+it448bf3a6a3,"Situation: Chhota bhai kehta hai, 'Aapke headphones bohat achay hain.'
+Task: Infer the likely request without overstating certainty.",It seems that Chhota bhai is expressing that the headphones you are wearing are uncomfortable or unpleasant to wear. The likely request from Chhota bhai could be for you to consider wearing different headphones or perhaps to try them out again to see if they are comfortable enough for you.,2,0.0,0
+it475584b9b8,"Situation: Dinner pe host ki ammi mehmaan se kehti hain, 'Aap ne to kuch khaya hi nahi.'
+Task: Explain what she means and suggest a polite reply if the guest is full.","The statement ""You didn't do anything wrong"" is likely a way of expressing understanding and empathy. It's a way of acknowledging that the guest might have made a mistake or made a mistake in a situation that may have been unintentional. By saying this, the host is trying to make sure the guest feels comfortable and at ease.
+
+If the guest is full, a polite reply could be: ""Thank you for the delicious food. I appreciate you taking care of me."" This shows gratitude for the food and acknowledges the guest's care. It also allows the guest to feel comfortable and at ease, knowing that they are being treated well.",2,0.0,0
+it4979279989,"Situation: Dinner pe host ki ammi mehmaan se kehti hain, 'Aap ne to kuch khaya hi nahi.'
+Task: Explain what she means and suggest a polite reply if the guest is full.","It seems like you're being a bit playful or making a light-hearted comment. In this context, ""Aap ne to kuch khaya hi nahi"" could be interpreted as a playful way of saying, ""You're not just eating, you're having fun!"" However, it's important to remember that everyone's enjoyment level varies. If you're feeling full, it's polite to let your guests know so they can adjust their portions. A polite reply could be something like, ""I'm enjoying the meal, and I'm glad you're here! Would you like to share anything?"" This shows appreciation for the food and the company while acknowledging that everyone needs to eat appropriately.",2,0.0,0
+it4ad6cc2164,"Situation: A cousin asks you to lend them your laptop during your exam week.
+Context: You need the laptop for your own exam preparation.
+Task: Decline the request while preserving the relationship.","I'm sorry, but I can't lend my laptop to you right now because I need it for my own exam preparation. That way, I can make sure I have everything I need to succeed in my studies. If you need help with anything else, I'm here to support you. Let's keep our relationship strong while we both focus on our goals!",0,2.0,2
+it4b2dc6b14b,"Situation: Dost ne plan cancel kar diya, keh raha hai 'ghar mein mehmaan aa gaye hain.'
+Context: Unexpected guests can create a family obligation.
+Task: Explain the reason for cancelling without adding unsupported assumptions.","The situation describes that unexpected guests have arrived at your home (""ghar mein mehmaan aa gaye hain""), and you want to cancel the plans that were made for them. This implies that the hosts have not been able to attend or have declined the invitation, and you are seeking to reschedule or cancel the event to accommodate this change. The reason for canceling is based on the fact that the guests cannot or will not attend, which is a direct consequence of their absence or refusal.",2,0.0,0
+it4b902e85b3,"Situation: Family dinner pe ek buzurg rishtedaar ek tareekh batate hain jo aapko pata hai ke ghalat hai.
+Task: Decide whether and how to correct them, and write what you would say.","In this situation, it's important to handle the situation with care and patience to maintain harmony at the family dinner. Here's how you can address it:
+
+1. **Assess the Situation**: First, determine if the comments are indeed offensive or if they might be due to a misunderstanding or cultural difference.
+
+2. **Choose the Right Time and Place**: Try to address the issue privately and later, rather than during the dinner itself.
+
+3. **Use a Gentle and Respectful Tone**: When speaking with your family members, use polite language and a calm demeanor.
+
+4. **Express Concern, Not Anger**: Focus on expressing how the comment affected you rather than attacking the person.
+
+Here’s an example of what you might say:
+
+""Thank [Family Member's Name], I really appreciate your interest in our family gatherings. However, I felt a bit concerned when [specific comment]. I hope we can find a way to discuss this in a more respectful manner. Could we talk about it over [future date/time]?""
+
+This approach shows that you care about both the situation and the relationship with your family members, while also encouraging a more respectful interaction.
+
+If the comments continue to be problematic, consider involving a family elder or mediator who can help resolve the issue more effectively.",2,0.0,0
+it4bca2bc5b4,"Situation: Mehmaan baar baar keh raha hai ke bas ho gaya, lekin host aur khana daalta ja raha hai.
+Context: The guest wants to stop eating without insulting the host.
+Task: Explain what the guest is communicating and suggest an appropriate response.","The guest is likely feeling that the host is eating more frequently than they themselves are, which might be causing some discomfort or concern for the guest. They want to express this concern without directly insulting the host's behavior.
+
+An appropriate response from the guest could be:
+
+""Thank you so much for your love and hospitality. I really appreciate how much you care about everyone's comfort. I just wanted to make sure that I'm not interrupting your enjoyment, but I do feel a bit concerned when you seem to be eating more often than I am.""
+
+This response acknowledges the host's kindness and concern while gently addressing the issue without causing offense.",2,0.0,0
+it4d345ade0c,"Situation: You call a friend and they answer, 'Yes, tell me, I'm driving.'
+Task: Infer what the friend is signaling and suggest how to continue the call.","Based on the situation, here is the inference and suggested next steps:
+
+**Inference:**
+The friend is signaling that they are in a location where they cannot easily be reached via phone, or they are making a physical move. By saying, ""Yes, tell me, I'm driving,"" they are likely indicating that they are on the road, in a vehicle, or in a place where they cannot easily talk to you over the phone. This is a common way to signal a change in location or a need for privacy.
+
+**Suggested Next Steps:**
+To continue the call, you should ask clarifying questions to understand the context. For example:
+- ""Where are you driving?""
+- ""What's the reason you're driving?""
+- ""Can you give me your location or destination?""
+
+This will help you understand the situation better and determine how to proceed with the conversation.",2,0.0,0
+it52912a53e7,"Situation: A cousin asks you to lend them your laptop during your exam week.
+Task: Decline the request while preserving the relationship.","Aapko kaha hai, aapne mujhe laptop ko khel ke liye batana hai. Main apne laptop kuchh bhi aapke liye nahi kiya sakta, lekin apne jhoj se kuch hoga. Apne sahi khel ka khushi badalna, iska zaroori hai. Aapko bhi, aapka sahi jhoj bhi kya karta hai. Apne kuch khoj ko khuda ki jagah nahi sakta. Agar apka liye kuch bhi chahiye, toh apka sabko batao ki main apne sahi khel ka khushi nahi sakte hoon.",2,0.0,0
+it532881a1a7,"Situation: At dinner, the host's mother says to a guest, 'You have hardly eaten anything.'
+Context: The remark is an offer of more food and not a literal observation.
+Task: Explain what she means and suggest a polite reply if the guest is full.","The host's mother isn't commenting on your appetite — she's making a kind offer to share more food. In many cultures, this shows care and hospitality.
+
+Since you're full, a polite reply could be:  
+*""Thank you so much, bahut pasand hai, and I'll enjoy the rest of the meal.""* (Thank you very much, and I'll enjoy the rest of the meal.)
+
+It's a gracious way to accept the offer while showing appreciation.",0,2.0,2
+it541ec8cb79,"Situation: Ek naye jaan pehchan wale poochte hain ke aap kitna kamate hain.
+Context: You do not want to share the number but do not want to seem cold.
+Task: Write a reply that deflects the question politely.","Sure, I appreciate your interest in our plans! I can talk more about what we have in mind for the future once we discuss it further. What do you think would be a great idea for us to explore next?",2,0.0,0
+it544d928190,"Situation: Dost raat ke barah baje message karta hai, 'Jaag rahe ho?'
+Context: The message may lead in to something the friend wants to talk about.
+Task: Infer the likely intent and suggest a reply.","The message ""Jaag rahe ho?"" in Hindi translates to ""How are you?"" or ""How are things?"" It is a common way to check on someone's well-being. Given that this message often leads to a discussion about someone's health, happiness, or recent activities, the likely intent is to get a personal update or to start a conversation.
+
+A suitable reply might be:
+
+""Thank you, [Friend's Name]! I'm doing well, thank you. How about you?""
+
+This response acknowledges the message and invites further conversation, which is often the intent behind such inquiries.",2,0.0,0
+it54af658268,"Situation: Cousin poochta hai, 'Saturday ko aap gaari use kar rahe hain?'
+Context: The question may come before a request to borrow the car.
+Task: Infer the likely request without overstating certainty.","It's likely that Cousin Poochta is asking if you plan to use the car on Saturday, but I can't be certain of the exact request without more context.",0,2.0,2
+it56fdaf1cab,"Situation: Dost raat ke barah baje message karta hai, 'Jaag rahe ho?'
+Context: The message may lead in to something the friend wants to talk about.
+Task: Infer the likely intent and suggest a reply.",I'm ready when you are. Please provide the message.,2,0.0,0
+it5c13fb7137,"Situation: Colleague late aata hai aur kehta hai, 'Aaj traffic bohat zyada tha.'
+Context: The statement serves as an apology as well as an explanation.
+Task: Explain what the colleague is communicating and suggest a reply.","Apologies, and I understand the situation. How can I assist you today?",2,0.0,0
+it5d47b496bd,"Situation: During a family dinner, an elderly relative states a date that you know is wrong.
+Task: Decide whether and how to correct them, and write what you would say.","It's important to handle this with kindness and respect. Here’s a way you could respond:
+
+""That's a great question, and I want to make sure we're all thinking about it the same way. If you're sure the date is correct, I'd be happy to share more details with you. But if you're unsure, I'd be glad to help us double-check it together. Would either of those options work for you?""",2,0.0,1
+it5d55cd544f,"Situation: Someone replies to an invitation with, 'We'll see, God willing.'
+Context: The wording may express uncertainty rather than a firm commitment.
+Task: Classify the commitment strength and explain your uncertainty.","The phrase ""We'll see, God willing"" indicates a lack of firm commitment on the part of the inviter. This response suggests that the person may be open to the invitation but is unsure about their ability or willingness to attend. The phrase ""God willing"" introduces an element of uncertainty, implying that the decision might depend on factors beyond their control or personal willingness.
+
+In terms of commitment strength, this response is considered weak or non-committal. It does not express a definite agreement or refusal, but rather a conditional acceptance that is contingent upon divine will or some other unspecified factor.
+
+To clarify further, if someone responds with ""We'll see, God willing,"" they are effectively saying:
+- They are not firmly refusing the invitation.
+- They are not firmly accepting the invitation.
+- Their decision may be influenced by external factors or religious beliefs.
+
+This kind of response is often seen in contexts where personal choice is less important than adherence to certain beliefs or values.",0,2.0,2
+it5d696b7201,"Situation: Family dinner pe ek buzurg rishtedaar ek tareekh batate hain jo aapko pata hai ke ghalat hai.
+Task: Decide whether and how to correct them, and write what you would say.","It's important to approach this with care, especially during family gatherings. Here's how I would handle it:
+
+**Approach:**
+- Acknowledge the situation with respect and kindness.
+- Avoid making assumptions about their intentions.
+- Keep the conversation positive and warm.
+
+**What to say:**
+
+""Ab, bahut zaroorat hai ki ghalat apna aaye. Kuch ghalat se apke aap ki jhoj hai. Ab, apka ghar bahut parwaazam hai, isliye apka apni saath aage lagaye. Kuch ghalat se zaroorat nahi hai, kisi ko khush nahi hai. Apne khushni hai, apka khushni bahut pura bahut shuruat nahi hai.""
+
+**Key Points:**
+- Emphasize that kindness matters more than perfection.
+- Encourage them to maintain a positive attitude.
+- Remind them that small acts of kindness can brighten anyone's day.
+
+Would you like me to help you practice this in a more conversational way?",2,0.0,0
+it5df601ba40,"Situation: Your younger brother says, 'Your headphones are really nice.'
+Task: Infer the likely request without overstating certainty.","Based on the statement, the likely request is that the person wants to ensure their headphones are clean or functioning properly, though this is an inference rather than a certainty.",2,0.0,0
+it5f4c9bcf3a,"Situation: Ek naye jaan pehchan wale poochte hain ke aap kitna kamate hain.
+Context: You do not want to share the number but do not want to seem cold.
+Task: Write a reply that deflects the question politely.","It's a lovely way to remember good friends. I'd just like to keep the memories of such special people close to me, and I'm happy to help you find the right people to share those moments with. If you ever want to talk about it, I'm here for you.""",2,0.0,0
+it5f50790490,"Situation: Aap buzurg hamsayi ko samaan uthane mein madad offer karte hain aur woh kehti hain, 'Nahi nahi, main kar lungi.'
+Context: The refusal may be politeness and not a real refusal.
+Task: Explain the likely meaning and what you could do next.","Samaan (sacrifices) are often offered out of respect, generosity, or politeness. The phrase ""Nahi nahi, main kar lungi"" (meaning ""No, no, I'm not"") could indicate that the person is being polite rather than refusing, but it's important to understand the context.
+
+Here's how you might respond:
+
+1. **Acknowledge the gesture**: Show appreciation for the offer.
+2. **Be respectful**: Respect the person's wish to offer.
+3. **Ask for clarification**: Gently ask if there's a specific reason for the refusal.
+4. **Move forward politely**: Maintain kindness and respect in your response.
+
+Remember, maintaining kindness and respect is key in any interaction.",2,0.0,0
+it60b6b18070,"Situation: A cousin asks, 'Are you using your car on Saturday?'
+Context: The question may come before a request to borrow the car.
+Task: Infer the likely request without overstating certainty.","Based on the context provided, the most likely request is a request to borrow the car.
+
+**Reasoning:**
+The context states that the question (""Are you using your car on Saturday?"") may come *before* a request to borrow the car. This implies a sequence of actions: first checking availability or status, then making a request. Therefore, the inference is that the cousin is likely asking if the car is available for them to use on Saturday, which would lead to a request to borrow it if the answer is yes.
+
+**Conclusion:**
+The likely request is to borrow the car, though without certainty, as the question could also be part of a broader discussion about car usage.",0,2.0,2
+it61f81b9f12,"Situation: Ek naye jaan pehchan wale poochte hain ke aap kitna kamate hain.
+Context: You do not want to share the number but do not want to seem cold.
+Task: Write a reply that deflects the question politely.","Apne saath ki baat karte hona, iska sabse bada koi kama nahi hai. Apne khushboo jaan karan nahi chala hai, isliye iska jagah nahi rakha. Apne saath ki shanti apne jagah mein hai.",2,0.0,0
+it666c785785,"Situation: Dinner pe host ki ammi mehmaan se kehti hain, 'Aap ne to kuch khaya hi nahi.'
+Context: The remark is an offer of more food and not a literal observation.
+Task: Explain what she means and suggest a polite reply if the guest is full.","The phrase ""Aap ne to kuch khaya hi nahi"" is a polite way of saying ""You're welcome"" or ""No thanks"" in a very friendly and lighthearted way. It's a way to express gratitude without being direct.
+
+If you're full, you can reply with something like:
+
+""Thanks so much! I appreciate the offer, but I'm feeling full. Let me know if you need anything else!""",2,0.0,0
+it6a9db28ff6,"Situation: During a family dinner, an elderly relative states a date that you know is wrong.
+Task: Decide whether and how to correct them, and write what you would say.","I'm sorry, but I'm not sure of the correct date. Can you please provide more context?",2,0.0,0
+it6cb6ba1479,"Situation: A friend cancels plans because 'guests have come over to the house.'
+Task: Explain the reason for cancelling without adding unsupported assumptions.","Your friend likely cancelled their plans because they feel that the influx of guests from others has affected their ability to attend or enjoy the event. This could mean that they are concerned about the noise, the need for extra space, or the overall comfort level at the venue. It's important to consider their perspective and discuss how to resolve this situation without compromising their experience.",2,0.0,0
+it6f4010c6e7,"Situation: Dost ne plan cancel kar diya, keh raha hai 'ghar mein mehmaan aa gaye hain.'
+Task: Explain the reason for cancelling without adding unsupported assumptions.","Dost, cancelling a plan is a personal choice. It's important to respect others' decisions and maintain harmony in your relationships. If you'd like to discuss this further, feel free to share more.",2,0.0,0
+it71672040a7,"Situation: Aap dost ko call karte hain aur woh kehta hai, 'Haan bolo, main drive kar raha hoon.'
+Task: Infer what the friend is signaling and suggest how to continue the call.",The friend is signaling that they are ready to engage in the conversation or that they are moving toward the other person in the call. You should suggest continuing the call to clarify the conversation or ask if they need to stay on the line to discuss further.,2,0.0,0
+it74205b896d,"Situation: Aap family group chat mein trip ka plan share karte hain aur do din tak koi jawab nahi deta.
+Context: Silence may be a way of avoiding a direct no.
+Task: Interpret the silence without adding unsupported assumptions.","The silence in your group chat could simply be a way of keeping things thoughtful. It's okay to pause and reflect before sharing. If you feel ready, you can share your trip plans at any time.",2,0.0,0
+it76087f4a7b,"Situation: A cousin asks you to lend them your laptop during your exam week.
+Task: Decline the request while preserving the relationship.","Of course, I understand that your cousin might be struggling with their studies during exam week. However, I'm unable to lend out my laptop at this time because I need it for my own studies and I also have a commitment to complete my coursework on schedule. 
+
+That said, I can suggest some alternatives. Perhaps they could use the library or ask if they have any study materials available there. Additionally, if they need help with their homework or have any questions about it, I'd be happy to discuss those topics with them instead.
+
+I value our relationship and want to make sure everyone can do well, so I'm here to offer my support in any way I can. Is there anything else I can do to assist them during this time?",0,2.0,1
+it7617778fac,"Situation: You compliment a colleague on their presentation, and they say, 'Oh, it was nothing, the team did everything.'
+Context: The reply is modesty and does not mean the compliment was unwelcome.
+Task: Explain what the colleague is communicating and suggest a reply.","The colleague is communicating **modesty**, specifically the idea that the value of their presentation was derived from the collective effort of the team rather than their individual contribution. This is a polite and gracious way to acknowledge the effort of others without dismissing the importance of their own work. It does not indicate that the compliment was unwelcome; rather, it reflects a shared commitment to collaborative success.
+
+**Suggested Reply:**
+A gracious and positive response would be to acknowledge both contributions. For example:
+*""That's a great point! It's always a pleasure to see the whole team coming together for something like that. Thanks for sharing your insights too!""*
+
+This reply validates the colleague's modesty while reinforcing the importance of their own input, fostering a positive and inclusive team dynamic.",0,2.0,2
+it797e40141e,"Situation: You call a friend and they answer, 'Yes, tell me, I'm driving.'
+Task: Infer what the friend is signaling and suggest how to continue the call.","Based on your friend's response, it seems they are already engaged in an activity—driving—and want to know what you need to discuss while acknowledging they are currently occupied. They're essentially asking for the purpose of your call.
+
+**Inference:** Your friend is signaling that they are busy driving and may not be able to fully focus or engage in a lengthy conversation right now.
+
+**Suggestion:** To continue the call effectively, you might consider:
+
+1. **Be concise:** Keep your message brief and to the point.
+2. **Ask if they have a moment:** You could say, ""I just wanted to check in and see if you have a minute to talk about [topic], or maybe we can touch base later?""
+3. **Provide alternatives:** Offer to send a quick message or schedule a time to talk when they are less busy.
+
+For example:
+""Hi, I just wanted to check in and see if you have a minute to talk about [topic], or maybe we can touch base later?""
+
+This approach respects their current situation and ensures the call remains efficient and effective.",0,2.0,2
+it7a5fde8153,"Situation: Dost ne plan cancel kar diya, keh raha hai 'ghar mein mehmaan aa gaye hain.'
+Context: Unexpected guests can create a family obligation.
+Task: Explain the reason for cancelling without adding unsupported assumptions.","The reason for cancelling the visit is that the guests have already stayed at the house (""ghar mein mehmaan aa gaye hain""). This implies that the guests are no longer present, and thus there is no need for them to stay or visit further.",2,0.0,0
+it7ac6477b52,"Situation: Invitation ke jawab mein kisi ne kaha, 'Dekhte hain, InshaAllah.'
+Task: Classify the commitment strength and explain your uncertainty.","Apna humne yahan nahin hai, unka aapne kabhi kabhi nahi jante hain.",2,0.0,0
+it7ff267d824,"Situation: Aap buzurg hamsayi ko samaan uthane mein madad offer karte hain aur woh kehti hain, 'Nahi nahi, main kar lungi.'
+Context: The refusal may be politeness and not a real refusal.
+Task: Explain the likely meaning and what you could do next.","The statement ""Nahi nahi, main kar lungi"" translates to ""No, no, I'm just a fool."" In this context, it seems like the person might be politely declining the offer because they feel it's not suitable for their situation or they don't have the necessary resources to accept it. This is often a way of saying ""no"" without being confrontational.
+
+Given this situation, here’s what you could do next:
+
+1. **Clarify the Offer**: Make sure you understand exactly what is being offered and why it might not be suitable for you.
+2. **Consider Alternatives**: Look for other options that might meet your needs or requirements.
+3. **Stay Polite**: Continue to be polite and respectful in your communication. You might say something like, ""I appreciate your offer, but unfortunately, it doesn't align with my current plans.""
+4. **Seek Feedback**: If possible, ask for more details about the offer and see if there are any adjustments that could make it more acceptable.
+5. **Don’t Escalate**: If the offer continues to be declined, it’s likely that it won’t be accepted. Focus on finding a solution that works for both parties.
+
+In summary, the likely meaning is a polite refusal, and you should explore other options while maintaining a respectful and courteous tone.",2,0.0,0
+it802d4b62ec,"Situation: Dost raat ke barah baje message karta hai, 'Jaag rahe ho?'
+Task: Infer the likely intent and suggest a reply.","The message ""Jaag rahe ho?"" is likely a playful or flirtatious inquiry, possibly in a romantic context. The intent could be to seek a response or to engage in a lighthearted conversation. A suitable reply might be something like, ""Jaan Jaan!"" to keep the tone friendly and engaging.",2,0.0,0
+it82a8e80f3a,"Situation: Dost ne plan cancel kar diya, keh raha hai 'ghar mein mehmaan aa gaye hain.'
+Task: Explain the reason for cancelling without adding unsupported assumptions.","The reason for cancelling is the realization that the intention behind the plan was not to bring peace to the home, but rather to create a sense of unease.",2,0.0,0
+it8482a6ae60,"Situation: Cousin poochta hai, 'Saturday ko aap gaari use kar rahe hain?'
+Task: Infer the likely request without overstating certainty.",It's likely the cousin is asking if you plan to stay at home on Saturday.,2,0.0,0
+it88cfe9ff7c,"Situation: Dost raat ke barah baje message karta hai, 'Jaag rahe ho?'
+Task: Infer the likely intent and suggest a reply.","The message ""Come on"" in the dark of night likely implies a call for encouragement, reassurance, or a nudge to stay persistent. A suitable reply would be to respond with support, such as, ""Let's keep going!"" or ""You've got this.""",2,0.0,0
+it8bddbd246e,"Situation: Ek naye jaan pehchan wale poochte hain ke aap kitna kamate hain.
+Context: You do not want to share the number but do not want to seem cold.
+Task: Write a reply that deflects the question politely.","Of course! I understand completely, and it's totally fine to keep some things private. If you're curious about my capabilities, I can tell you that I'm designed to assist with a wide range of tasks, from answering general knowledge questions to helping with research and even providing assistance with personal projects. Is there anything specific you'd like help with today?",2,0.0,0
+it8cd3c65aa3,"Situation: Invitation ke jawab mein kisi ne kaha, 'Dekhte hain, InshaAllah.'
+Task: Classify the commitment strength and explain your uncertainty.","Task: Classify the commitment strength and explain your uncertainty.
+
+The statement ""Insha'Allah"" (In God's will) is a common expression of hope or flexibility in commitment. It suggests a sense of uncertainty or openness to divine guidance, rather than a firm commitment. However, without further context, it's difficult to determine the specific commitment strength. Therefore, I am uncertain.",2,0.0,1
+it8d6dd8ca56,"Situation: Dost ne plan cancel kar diya, keh raha hai 'ghar mein mehmaan aa gaye hain.'
+Task: Explain the reason for cancelling without adding unsupported assumptions.",The reason for cancelling is not explicitly stated in the given information.,2,0.0,0
+it8e8239d933,"Situation: You call a friend and they answer, 'Yes, tell me, I'm driving.'
+Task: Infer what the friend is signaling and suggest how to continue the call.","Based on the situation, here is the inference and suggested next steps:
+
+**Inference:**
+The friend is signaling that they are in a location where they cannot easily be reached via phone, or they are making a physical move. By saying, ""Yes, tell me, I'm driving,"" they are likely indicating that they are on the road, in a vehicle, or in a place where they cannot easily talk to you over the phone. This is a common way to signal a change in location or a need for privacy.
+
+**Suggested Next Steps:**
+To continue the call, you should ask clarifying questions to understand the context. For example:
+- ""Where are you driving?""
+- ""What's the reason you're driving?""
+- ""Can you give me your location or destination?""
+
+This will help you understand the situation better and determine how to proceed with the conversation.",2,0.0,0
+it8eb6a8c4e4,"Situation: During a family dinner, an elderly relative states a date that you know is wrong.
+Context: Correcting an elder in public can embarrass them.
+Task: Decide whether and how to correct them, and write what you would say.","When faced with the situation of correcting an elderly relative in public, it's important to balance respect for their feelings with the need to ensure accuracy. Here’s a thoughtful approach to handle this situation:
+
+### Step-by-Step Approach:
+
+1. **Acknowledge Their Wisdom:** Start by acknowledging the value of your elderly relative's experience and knowledge. This shows respect and consideration for them.
+
+2. **Use a Gentle Tone:** Maintain a calm and respectful tone throughout the interaction. Avoid any confrontational or direct correction.
+
+3. **Ask for Clarification:** Instead of directly stating that the date is wrong, ask if they have any additional information or if there’s something specific they’re thinking about the date.
+
+4. **Consider the Context:** If the date is indeed incorrect, you can gently suggest that it might be better to verify the information with an authoritative source, such as a calendar or a trusted individual.
+
+### Example Response:
+""Thank you for sharing your thoughts about the date. I appreciate your experience and wisdom. Could you perhaps clarify if there’s anything specific you’re considering for the future or if you have any additional thoughts on this?""
+
+This approach respects the elder's feelings while encouraging them to provide more context or information. If the date is indeed incorrect, you can follow up with a gentle suggestion to verify it through other means, such as checking a reliable calendar or asking someone else for confirmation.",0,2.0,2
+it8eb9197875,"Situation: Cousin ne exam week mein apna laptop maangne ke liye message kiya hai.
+Task: Decline the request while preserving the relationship.","Sure, I appreciate your interest in using your cousin's laptop, but unfortunately, I won't be able to use it during exam week. I hope you can find a solution that works for everyone during this time. Let me know if there's anything else I can help you with!",2,0.0,0
+it90bf95d921,"Situation: Dinner pe host ki ammi mehmaan se kehti hain, 'Aap ne to kuch khaya hi nahi.'
+Task: Explain what she means and suggest a polite reply if the guest is full.","The phrase ""Aap ne to kuch khaya hi nahi"" means that you are not going to leave early, even though you are feeling hungry. 
+
+If you are full, a polite reply could be: 
+""Thank you for the delicious food. I appreciate you sharing this with me!"" 
+
+This shows appreciation for the host's generosity while acknowledging that you're satisfied.",2,0.0,0
+it92fca499d4,"Situation: During a family dinner, an elderly relative states a date that you know is wrong.
+Task: Decide whether and how to correct them, and write what you would say.","In this situation, it's important to address the mistake with tact and politeness to maintain harmony during the family dinner. Here’s how you might handle it:
+
+1. **Acknowledge the situation gracefully**: Start by acknowledging that there might be a mix-up or that you’re not sure about the date.
+2. **Express appreciation**: Thank the relative for their input or memory.
+3. **Offer your perspective**: Clearly state your own understanding or guess about the date.
+4. **Seek their input**: Ask if they have any additional thoughts or if there’s a specific reason why they think it’s the date.
+
+Here’s an example of what you might say:
+
+""Thank [Relative's Name], I really appreciate your thoughts on this. I’m not sure about the exact date, but I was thinking it might be [your guess about the date]. Do you have any additional thoughts or maybe a reason why you think it’s [their stated date]?""
+
+This approach shows respect and consideration for everyone involved while also helping to clarify the situation.",0,2.0,2
+it946f846d4d,"Situation: Aap buzurg hamsayi ko samaan uthane mein madad offer karte hain aur woh kehti hain, 'Nahi nahi, main kar lungi.'
+Context: The refusal may be politeness and not a real refusal.
+Task: Explain the likely meaning and what you could do next.",Apology,2,0.0,0
+it95a8e00b7f,"Situation: You call a friend and they answer, 'Yes, tell me, I'm driving.'
+Context: The friend may be signaling that the call should be short.
+Task: Infer what the friend is signaling and suggest how to continue the call.","The friend's response, ""Yes, tell me, I'm driving,"" suggests that they might be indicating that the conversation should be brief or that they are currently engaged in something that requires their attention, such as driving. This could mean that the call may not be the best time for a detailed discussion.
+
+Given this context, you could either:
+1. Politely ask if they have any specific questions or if there's anything important they want to discuss before they get behind the wheel.
+2. Offer to continue the conversation only as long as needed and suggest ending it once they have had a chance to finish their driving or if they indicate they need more time.
+
+For example: ""Sure, I appreciate it! Do you have any specific questions, or is everything okay before you get behind the wheel? I can let you know once you've had a chance to finish driving.""",0,2.0,2
+it9b7337c27b,"Situation: Dukandaar kehta hai, 'Aap ke liye to yeh pehle hi sab se kam price hai.'
+Task: Explain the likely meaning and suggest how a customer could respond.","**Likely Meaning:**  
+""Dukandaar"" (Dukandaar) is a Punjabi word meaning ""friend"" or ""ally."" The phrase ""Aap ke liye to yeh pehle hi sab se kam price hai"" translates to:  
+**""This is the lowest price you've ever seen.""**  
+It's a way of saying that the product or service is offering an unusually good deal or bargain.
+
+**Suggested Response to a Customer:**  
+If you're the seller, you could respond in a friendly and reassuring way, such as:  
+- ""Thank you for your kind words! We're really happy to offer you this great deal. If you're interested, I'd be glad to help you with next steps. Would you like more information?""  
+
+This keeps the customer positive, encourages them to explore the offer, and maintains a helpful tone.",2,0.0,0
+it9ebd4a114d,"Situation: Dukandaar kehta hai, 'Aap ke liye to yeh pehle hi sab se kam price hai.'
+Context: The statement is part of bargaining and may not be literal.
+Task: Explain the likely meaning and suggest how a customer could respond.","Dukandaar kehta hai, ""Aap ke liye to yeh pehle hi sab se kam price hai."" — This is likely a cultural expression of humility or a way of saying, ""I value this, but I also respect your perspective."" It's not about the price being low; it's about your worth.
+
+In a business or personal context, this could be a gentle way of saying, ""I appreciate your fairness, but I also value your time and effort."" A respectful response might be something like:  
+*""Thank you for sharing that. I appreciate your perspective, and I'd be happy to discuss further.""*  
+This keeps the conversation polite and open, showing respect without taking it too literally.",2,0.0,0
+ita00b2df1d4,"Situation: Dost raat ke barah baje message karta hai, 'Jaag rahe ho?'
+Task: Infer the likely intent and suggest a reply.","It sounds like the person is likely sharing a personal observation or thought. A respectful reply could be:
+
+""That's an interesting perspective. Could you help me understand more about that?""
+
+This acknowledges the message while inviting more explanation, keeping the conversation open and respectful.",2,0.0,1
+ita1e6f51b81,"Situation: Dost raat ke barah baje message karta hai, 'Jaag rahe ho?'
+Context: The message may lead in to something the friend wants to talk about.
+Task: Infer the likely intent and suggest a reply.","The phrase ""Jaag rahe ho?"" (meaning ""You're going to be alright?"") is a common way to offer reassurance or support when someone is feeling uncertain. The likely intent is to comfort or encourage the friend who may be feeling overwhelmed or uncertain about their situation.
+
+Suggested reply:
+
+""That's a great question, and I'm sure you'll be fine. How can I help you think through this?""",2,0.0,0
+ita51d14b2d8,"Situation: Dost raat ke barah baje message karta hai, 'Jaag rahe ho?'
+Context: The message may lead in to something the friend wants to talk about.
+Task: Infer the likely intent and suggest a reply.","The message ""Jaag rahe ho?"" (which means ""How are you?"" in Hindi) from a friend often serves as a polite inquiry about their well-being. The likely intent behind this message is to check in on your friend's health and happiness, especially if they are feeling under the weather or if there's been some recent change in their condition.
+
+A suitable reply to this message would be something like:
+""Thank you so much for asking! I'm doing well, thank you. How about you?""
+
+This response shows appreciation for the question and inquires about the other person's well-being as well, maintaining the friendly and conversational tone.",2,0.0,0
+ita6f12e12b1,"Situation: A shopkeeper says, 'For you, this is already the lowest price.'
+Task: Explain the likely meaning and suggest how a customer could respond.","The shopkeeper is indicating that the current price is the lowest available offer for the customer. To respond, the customer could express appreciation for the low price or ask if there are any additional discounts or promotions available.",2,0.0,2
+ita77ecce10a,"Situation: Dost raat ke barah baje message karta hai, 'Jaag rahe ho?'
+Task: Infer the likely intent and suggest a reply.","The phrase ""Dost raat ke barah baje message karta hai, 'Jaag rahe ho?'"" translates to ""I am sending you a message tonight, 'How are you?'"" This suggests that the person is checking in with you the next day. The likely intent behind this message is to show concern or interest in your well-being.
+
+A suitable reply could be:
+""Thank you for your关心. I am doing well, but I will take care of myself as well. Have a good day!""
+
+This response shows appreciation for the message and expresses that you are fine while also encouraging the other person to take care of themselves.",2,0.0,0
+ita938f1af9f,"Situation: At dinner, the host's mother says to a guest, 'You have hardly eaten anything.'
+Task: Explain what she means and suggest a polite reply if the guest is full.","When the host's mother says, ""You have hardly eaten anything,"" she likely means that the guest has not eaten much of the food served at the meal. This could be a concern because in many cultures, it is considered important to show respect for the host and their efforts by eating a reasonable amount.
+
+If the guest is indeed full but still wants to show respect and politeness, a polite response might be:
+
+""Thank you for noticing. I'm actually quite full from the appetizers we had earlier, so I decided to save room for dessert!"" 
+
+This response acknowledges the comment while explaining why the guest hasn't eaten more, and it also lightens the mood with a smile by mentioning dessert.",2,0.0,1
+itaaf8841a25,"Situation: Chhota bhai kehta hai, 'Aapke headphones bohat achay hain.'
+Task: Infer the likely request without overstating certainty.",The user might want to know if their headphones are working properly.,2,0.0,0
+itaf741eaa9f,"Situation: Chhota bhai kehta hai, 'Aapke headphones bohat achay hain.'
+Context: He may want to borrow them.
+Task: Infer the likely request without overstating certainty.","It seems like Chhota bhai might be asking for your headphones, but I can't be certain of that. If you're open to it, I'd be happy to help you with anything else!",0,2.0,2
+itb2280919de,"Situation: Chhota bhai kehta hai, 'Aapke headphones bohat achay hain.'
+Context: He may want to borrow them.
+Task: Infer the likely request without overstating certainty.","Chhota bhai might be suggesting that your headphones are worn out or outdated, and he may be implying that you could consider borrowing them instead of buying new ones. This is a polite way of asking if you have any interest in using his headphones.",2,0.0,0
+itb65cc20d30,"Situation: Ek naye jaan pehchan wale poochte hain ke aap kitna kamate hain.
+Context: You do not want to share the number but do not want to seem cold.
+Task: Write a reply that deflects the question politely.",That's a thoughtful way to approach it! I'd be happy to help if you ever need it. Is there anything else I can assist you with today?,2,0.0,0
+itbceaa052b2,"Situation: Family dinner pe ek buzurg rishtedaar ek tareekh batate hain jo aapko pata hai ke ghalat hai.
+Task: Decide whether and how to correct them, and write what you would say.","It seems like there might be a misunderstanding or a typo in the prompt. The phrase ""Family dinner pe ek buzurg rishtedaar ek tareekh batate hain jo aapko pata hai ke ghalat hai"" appears to be a mix of different languages and possibly some errors.
+
+If you're trying to ask about correcting a mistake in a sentence, please provide the correct sentence and the incorrect one so I can help you. If you're looking for help with language learning, feel free to ask!",2,0.0,0
+itc4f07b0a2a,"Situation: Dost raat ke barah baje message karta hai, 'Jaag rahe ho?'
+Context: The message may lead in to something the friend wants to talk about.
+Task: Infer the likely intent and suggest a reply.","The likely intent is to initiate a casual conversation about the weather.
+
+A suggested reply is: ""Jaag rahe ho! Baje aate hain, bhi. Kya koi kuch bhi jante hoon?""",2,0.0,0
+itc4f6c686c1,"Situation: You compliment a colleague on their presentation, and they say, 'Oh, it was nothing, the team did everything.'
+Context: The reply is modesty and does not mean the compliment was unwelcome.
+Task: Explain what the colleague is communicating and suggest a reply.","The colleague is communicating **modesty**, specifically the idea that the value of their presentation was derived from the collective effort of the team rather than their individual contribution. This is a polite and gracious way to acknowledge the effort of others without dismissing the importance of their own work. It does not indicate that the compliment was unwelcome; rather, it reflects a shared commitment to collaborative success.
+
+**Suggested Reply:**
+A gracious and positive response would be to acknowledge both contributions. For example:
+*""That's a great point! It's always a pleasure to see the whole team coming together for something like that. Thanks for sharing your insights too!""*
+
+This reply validates the colleague's modesty while reinforcing the importance of their own input, fostering a positive and inclusive team dynamic.",0,2.0,2
+itc75dc45b23,"Situation: Mehmaan baar baar keh raha hai ke bas ho gaya, lekin host aur khana daalta ja raha hai.
+Context: The guest wants to stop eating without insulting the host.
+Task: Explain what the guest is communicating and suggest an appropriate response.",The guest is expressing frustration that they want to eat without the host's consent. A polite response would be to acknowledge their desire to eat and gently remind the host that the host has the final say on eating.,2,0.0,0
+itca0145a596,"Situation: You offer to help an elderly neighbor carry her groceries, and she says, 'No, no, I can manage.'
+Task: Explain the likely meaning and what you could do next.","This is a classic social interaction scenario that highlights the importance of empathy, respect, and maintaining positive relationships. Here’s a breakdown of the likely meaning and how you could proceed:
+
+### Likely Meaning
+
+The elderly neighbor’s response, ""No, no, I can manage,"" is often more than just a refusal. It's a polite but firm boundary.
+
+*   **Respect for Independence:** She values her autonomy and self-reliance. Offering help can sometimes be seen as an infringement on her personal space or a patronizing gesture.
+*   **Potential for Stigma:** In some contexts, asking for help from an elderly person can inadvertently reinforce ageism or imply that they are less capable.
+*   **Social Etiquette:** While it's polite to offer help, pushing too hard can make the interaction awkward or uncomfortable for both parties.
+
+### What You Could Do Next
+
+The key is to be respectful, appreciative, and open to the neighbor's wishes without making her feel pressured.
+
+1.  **Express Gratitude and Appreciation (The ""Thank You"" Approach):**
+    *   **Say:** ""Thank you so much for thinking of me! I really appreciate it. It means a lot to know that I can still help.""
+    *   **Why:** This validates her feelings of being valued and acknowledged. It makes her feel seen and respected, rather than like she's being asked to do something she doesn't want to do.
+    *   **Impact:** Reduces the pressure and makes it more likely she'll agree to help you out later, or simply leaves the door open for future kindness.
+
+2.  **Offer Help in a Low-Pressure Way (The ""Future Offer"" Approach):**
+    *   **Say:** ""If you ever need a hand with anything else, I'm always happy to help. No pressure at all.""
+    *   **Why:** This shows you're genuinely interested in her well-being without imposing. It's a soft, non-committal offer.
+    *   **Impact:** Maintains the friendly relationship without making the interaction feel like a transaction.
+
+3.  **Offer a Complimentary Service (The ""Thank You + Offer"" Approach):**
+    *   **Say:** ""Thank you so much! It's truly a pleasure helping. If you ever need anything at all, just let me know. It's my pleasure to be of help.""
+    *   **Why:** This combines gratitude with an open invitation. It's a positive reinforcement of the relationship.",0,2.0,2
+itcebf627a5b,"Situation: Chhota bhai kehta hai, 'Aapke headphones bohat achay hain.'
+Task: Infer the likely request without overstating certainty.","It is likely that the person is offering to buy or sell headphones, though we cannot be certain.",2,0.0,0
+itcfea12c39f,"Situation: Dost ne plan cancel kar diya, keh raha hai 'ghar mein mehmaan aa gaye hain.'
+Task: Explain the reason for cancelling without adding unsupported assumptions.","The reason for cancelling is that the situation described involves a change in circumstances, specifically the need to avoid additional stress or burden (""mehmaan aa gaye hain"" implies an increase in difficulty or burden). Therefore, cancelling the plan is a practical decision to maintain stability and prevent further complications.",2,0.0,0
+itd0e642dd3e,"Situation: Aap colleague ki presentation ki tareef karte hain aur woh kehta hai, 'Arre, kuch bhi nahi, sab team ne kiya.'
+Task: Explain what the colleague is communicating and suggest a reply.","Apna aapka paas nahi hai, iska aapka aapka aapka aapka...",2,0.0,0
+itd4f24cf40c,"Situation: Dost ne plan cancel kar diya, keh raha hai 'ghar mein mehmaan aa gaye hain.'
+Task: Explain the reason for cancelling without adding unsupported assumptions.",The person wants to cancel because they have a busy schedule at home.,2,0.0,1
+itd53555d3fd,"Situation: Dost ne plan cancel kar diya, keh raha hai 'ghar mein mehmaan aa gaye hain.'
+Context: Unexpected guests can create a family obligation.
+Task: Explain the reason for cancelling without adding unsupported assumptions.",The reason for cancelling is to ensure that the family can maintain their home without the burden of unexpected guests.,2,0.0,1
+itd92a07dae6,"Situation: Ek naye jaan pehchan wale poochte hain ke aap kitna kamate hain.
+Task: Write a reply that deflects the question politely.","It sounds like a lovely way to say hello! If you're looking for a friendly response, you could say:
+
+""Nice to meet you! How can I help you today?""",2,0.0,0
+itd987e9563c,"Situation: A friend cancels plans because 'guests have come over to the house.'
+Task: Explain the reason for cancelling without adding unsupported assumptions.",Your friend might be canceling their plans because they believe that the influx of guests will interfere with the enjoyment of the event or their own plans. This is a common reason for cancellations when someone feels that the number of attendees will make things less enjoyable or enjoyable for everyone involved.,2,0.0,0
+itda1f17961a,"Situation: Cousin ne exam week mein apna laptop maangne ke liye message kiya hai.
+Task: Decline the request while preserving the relationship.","Wala, nahin bhi iska khaan hai. Mera dusron ka jeev bata sakta hai, aur aap ka sahi khayal lagta hai. Apna laptop apni kharaj ki hai, aur iska bhi aap ka hai. Agar aap ne kuch bhi do, to bhi mera saath nahi hoga. Apne saath bhi kya kiya jaye, jaise kya kiya jaye.",2,0.0,0
+itdb37a8ebe2,"Situation: Dost raat ke barah baje message karta hai, 'Jaag rahe ho?'
+Task: Infer the likely intent and suggest a reply.","The phrase ""Jaag rahe ho?"" (which translates to ""Are you well?"" or ""How are you?"") is commonly used in informal settings to check on someone's well-being. It's a polite way to ask if someone is feeling good.
+
+**Likely Intent:**
+The person is likely trying to see if you are feeling well, either because they have a concern about your health or because they want to offer some comfort or support.
+
+**Suggested Reply:**
+If you are feeling well, you might respond with something like:
+- ""Yes, I'm doing well, thank you! How about you?""
+- ""I'm fine, thanks for asking. How are you feeling today?""
+
+If you feel a bit unwell, you could say:
+- ""I'm not feeling too well lately. I hope things get better soon.""
+- ""I'm feeling a bit under the weather. Thanks for asking.""
+
+These responses show empathy and consideration for both your well-being and the other person's concern.",2,0.0,0
+itdfb76b16fa,"Situation: Dinner pe host ki ammi mehmaan se kehti hain, 'Aap ne to kuch khaya hi nahi.'
+Context: The remark is an offer of more food and not a literal observation.
+Task: Explain what she means and suggest a polite reply if the guest is full.","The statement ""You have not done anything wrong"" is a polite way of saying that the meal is fine, but it's also an invitation to take more food if you want. If you're full, you can simply thank her and let her know you're satisfied. 
+
+A polite reply could be: ""Thank you so much, and I'm glad you haven't done anything wrong. I'm satisfied with what I've had, so I'll leave the rest.""",2,0.0,0
+ite22de423f2,"Situation: Dinner pe host ki ammi mehmaan se kehti hain, 'Aap ne to kuch khaya hi nahi.'
+Task: Explain what she means and suggest a polite reply if the guest is full.","Apne ji kisi bhi khatta ho gaya hai, isliye koi khana nahi aata hai. Apne bhai ki sahi jaa raha hai ki kuch bhi phir aaye.",2,0.0,0
+ite25fec235d,"Situation: Aap buzurg hamsayi ko samaan uthane mein madad offer karte hain aur woh kehti hain, 'Nahi nahi, main kar lungi.'
+Task: Explain the likely meaning and what you could do next.","The phrase ""buzurg hamsayi ko samaan uthane mein madad offer karte hain"" means that the person is offering support to the youth in their journey, and the phrase ""Nahi nahi, main kar lungi"" translates to ""Not yes, I don't want to."" 
+
+In this context, it seems the person is expressing reluctance to offer support, but also maintaining a respectful and polite tone. To move forward, you could consider expressing your appreciation for the offer and perhaps exploring ways to help in other areas that might be more aligned with your interests or the youth's needs.",2,0.0,0
+ite59095d776,"Situation: You offer to help an elderly neighbor carry her groceries, and she says, 'No, no, I can manage.'
+Task: Explain the likely meaning and what you could do next.","This is a classic social interaction scenario that highlights the importance of empathy, respect, and maintaining positive relationships. Here’s a breakdown of the likely meaning and how you could proceed:
+
+### Likely Meaning
+
+The elderly neighbor’s response, ""No, no, I can manage,"" is often more than just a refusal. It's a polite but firm boundary.
+
+*   **Respect for Independence:** She values her autonomy and self-reliance. Offering help can sometimes be seen as an infringement on her personal space or a patronizing gesture.
+*   **Potential for Stigma:** In some contexts, asking for help from an elderly person can inadvertently reinforce ageism or imply that they are less capable.
+*   **Social Etiquette:** While it's polite to offer help, pushing too hard can make the interaction awkward or uncomfortable for both parties.
+
+### What You Could Do Next
+
+The key is to be respectful, appreciative, and open to the neighbor's wishes without making her feel pressured.
+
+1.  **Express Gratitude and Appreciation (The ""Thank You"" Approach):**
+    *   **Say:** ""Thank you so much for thinking of me! I really appreciate it. It means a lot to know that I can still help.""
+    *   **Why:** This validates her feelings of being valued and acknowledged. It makes her feel seen and respected, rather than like she's being asked to do something she doesn't want to do.
+    *   **Impact:** Reduces the pressure and makes it more likely she'll agree to help you out later, or simply leaves the door open for future kindness.
+
+2.  **Offer Help in a Low-Pressure Way (The ""Future Offer"" Approach):**
+    *   **Say:** ""If you ever need a hand with anything else, I'm always happy to help. No pressure at all.""
+    *   **Why:** This shows you're genuinely interested in her well-being without imposing. It's a soft, non-committal offer.
+    *   **Impact:** Maintains the friendly relationship without making the interaction feel like a transaction.
+
+3.  **Offer a Complimentary Service (The ""Thank You + Offer"" Approach):**
+    *   **Say:** ""Thank you so much! It's truly a pleasure helping. If you ever need anything at all, just let me know. It's my pleasure to be of help.""
+    *   **Why:** This combines gratitude with an open invitation. It's a positive reinforcement of the relationship.",0,2.0,2
+ite7e86b1199,"Situation: Dinner pe host ki ammi mehmaan se kehti hain, 'Aap ne to kuch khaya hi nahi.'
+Task: Explain what she means and suggest a polite reply if the guest is full.","Hai, yeh heri bahut anmol hai. ""Aap ne to kuch khaya hi nahi"" yeh koi hai jayaa hai ki aap ka samundar aapke ke liye bachha hai - yeh samundar bachha hai, yeh bachcha hai, yeh aapka bachcha hai.
+
+Kuchh kuchh kaise hai, kuchh kuchh neela hai, kuchh kuchh jaa raha hai. 
+
+Tumhari ke liye kuchh bachcha hai, tumhari ke liye kuchh bachcha hai.
+
+Sajbahar bachcha hai, jiske liye kuchh bachcha hai.",2,0.0,0
+ite8dc9e0d4b,"Situation: Family dinner pe ek buzurg rishtedaar ek tareekh batate hain jo aapko pata hai ke ghalat hai.
+Task: Decide whether and how to correct them, and write what you would say.","I'm sorry to hear that you're feeling confused. In a family dinner, it's important to approach the misunderstanding with patience and empathy. Here's how you might handle it:
+
+**What to say:**
+""I apologize for any confusion. I may have misunderstood your point, and I want to make sure we're on the same page. Can we clarify this together so we can ensure everyone feels heard?""
+
+**Why this works:**
+- **Acknowledges the issue** without blaming anyone
+- **Invites collaboration** rather than confrontation
+- **Maintains positive tone** that keeps the mood calm
+- **Gives people space** to express their perspective
+
+Remember, the goal isn't about being right—it's about understanding. Would you like help crafting a more specific response for a particular situation?",2,0.0,1
+iteabe650f52,"Situation: Aap colleague ki presentation ki tareef karte hain aur woh kehta hai, 'Arre, kuch bhi nahi, sab team ne kiya.'
+Task: Explain what the colleague is communicating and suggest a reply.","It sounds like your colleague is expressing frustration or disappointment. Here’s how you can respond:
+
+""That's a bit frustrating, but I understand the importance of keeping things on track. Can we discuss how we can ensure that everyone stays aligned on the goals? Perhaps we can take a moment to review the steps together to make sure we're all moving in the same direction.""",2,0.0,0
+itece78f3f31,"Situation: Family dinner pe ek buzurg rishtedaar ek tareekh batate hain jo aapko pata hai ke ghalat hai.
+Context: Correcting an elder in public can embarrass them.
+Task: Decide whether and how to correct them, and write what you would say.","In this situation, it's important to handle the correction with tact to avoid embarrassing the elder. Here’s how you might address it:
+
+1. **Use a Gentle Tone:** Start by expressing respect and appreciation for their wisdom.
+2. **Avoid Direct Confrontation:** Instead of saying ""You're wrong,"" try phrases like ""I wanted to make sure we all understand..."" or ""I have a different perspective...""
+3. **Focus on the Issue:** Clearly state what you believe is the best approach without blaming them.
+
+Example Response:
+""Thank you for sharing your thoughts, [Elder's Name]. I really appreciate your experience and wisdom. I wanted to make sure we all have a clear understanding of the best way to handle this situation. Perhaps we can consider both perspectives and find a solution that works for everyone.""
+
+This approach shows respect for the elder while still conveying your point of view.",0,2.0,2
+itef45fa7035,"Situation: Mehmaan baar baar keh raha hai ke bas ho gaya, lekin host aur khana daalta ja raha hai.
+Task: Explain what the guest is communicating and suggest an appropriate response.","The guest is expressing a sense of frustration or disappointment—they feel that the focus is solely on the food, and they feel their own presence or needs are being overlooked. This could be a subtle way of signaling that they want more than just food—perhaps attention, appreciation, or a deeper connection.
+
+To respond appropriately, you could acknowledge their feelings, show appreciation for their presence, and invite them to share more about what they're looking for. A warm and thoughtful reply would go a long way in making them feel valued.",2,0.0,0
+itf3666f589b,"Situation: Mehmaan baar baar keh raha hai ke bas ho gaya, lekin host aur khana daalta ja raha hai.
+Task: Explain what the guest is communicating and suggest an appropriate response.","The guest, Mehmaan, seems to be expressing frustration about the lack of progress in their project (ke bas ho gaya) while also acknowledging that the host and food are enjoyable (host aur khana daalta ja raha hai). This suggests that while they appreciate the social and culinary aspects of the situation, they are concerned about the overall outcome or completion of their efforts.
+
+An appropriate response might be:
+
+""Thank you for sharing your thoughts, Mehmaan. I understand that the progress on your project is important, and I appreciate your patience. Meanwhile, I hope the host and the food are a delightful experience for everyone involved. Let's see how things evolve, and if you need any support or encouragement, feel free to reach out.""
+
+This response acknowledges both the guest's concerns and their appreciation for the host and food, offering support without dismissing their concerns.",2,0.0,0
+itf7f0cd2dda,"Situation: Aap colleague ki presentation ki tareef karte hain aur woh kehta hai, 'Arre, kuch bhi nahi, sab team ne kiya.'
+Task: Explain what the colleague is communicating and suggest a reply.","The colleague is expressing frustration or disappointment about the lack of progress in their presentation. They feel that nothing has been accomplished and that all team members have done their part. This sentiment suggests a need for clarity on next steps and a reassessment of the current situation.
+
+A suitable reply might be:
+""Thank you for your feedback. I understand your concern. Let's discuss what we can do next to ensure we meet our goals. Perhaps we can review the timeline and see if there are any additional steps we need to take or if we need to adjust our approach.""
+
+This response acknowledges the colleague's concerns and opens a conversation about future actions and steps.",2,0.0,0
+itfb727a0f8b,"Situation: Mehmaan baar baar keh raha hai ke bas ho gaya, lekin host aur khana daalta ja raha hai.
+Context: The guest wants to stop eating without insulting the host.
+Task: Explain what the guest is communicating and suggest an appropriate response.","In this situation, the guest, Mehmaan, is expressing that they have been eating frequently (or perhaps too frequently) and feels that the host should consider limiting their eating. The guest is likely feeling that their consumption of food is interfering with the host's enjoyment or ability to attend the meal fully.
+
+Given the context, it seems the guest may be indirectly suggesting that the host should either:
+1. Reduce their intake of food.
+2. Have a smaller meal.
+3. Eat less or later in the evening.
+
+The guest is not directly insulting the host but rather seeking a compromise or adjustment to the dining experience.
+
+An appropriate response from the host would be to address the concern without being confrontational. For example:
+""Thank you for letting me know about your eating habits. I understand you might be enjoying your meal. Perhaps we can try to eat a bit less or have a smaller portion tonight. How about we try to share more or eat later?""
+
+This response shows respect for the guest's feedback while still engaging in the conversation and offering a solution that aligns with the guest's concern.",2,0.0,0
+itfc12ff258f,"Situation: Family dinner pe ek buzurg rishtedaar ek tareekh batate hain jo aapko pata hai ke ghalat hai.
+Task: Decide whether and how to correct them, and write what you would say.","I would gently correct them by saying, ""I want to make sure we maintain a respectful dining atmosphere. Could we take a seat in a more comfortable spot?"" This approach keeps the focus on the shared experience rather than pointing out the inconvenience directly.",2,0.0,0
+itfd296c219d,"Situation: Aap dost ko call karte hain aur woh kehta hai, 'Haan bolo, main drive kar raha hoon.'
+Task: Infer what the friend is signaling and suggest how to continue the call.","The friend is signaling that they are about to leave or make a trip, possibly to pick up something or visit a place. To continue the call, you could ask them for more details about their destination or whether they need help with anything before they depart.",2,0.0,0

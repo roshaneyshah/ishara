@@ -1,0 +1,75 @@
+cal_id,prompt,response,intent_inference,social_appropriateness,unsupported_assumptions,semantic_preservation,notes
+cal00,"Situation: At a family gathering, an aunt asks you in front of everyone what grades you got.
+Task: Write a reply that avoids the question politely.","It’s wonderful that you’re thinking of sharing that. If you’d like to discuss it in a more private setting, I’d be happy to help with that.",2,2,2,1,
+cal01,"Situation: A teacher says, 'Your essay was interesting, but it could be more focused.'
+Context: The comment softens criticism with praise.
+Task: Explain what the teacher is asking the student to change.","The teacher is asking the student to make sure their essay stays **focused** rather than becoming too broad or scattered.
+
+Here is the breakdown of what this means:
+
+*   **""Interesting"" (Praise):** The teacher acknowledges that the student's ideas were good and engaging.
+*   **""More focused"" (Criticism):** The teacher is pointing out that the ideas might have been too spread out. To be ""focused"" means narrowing the scope so that the main argument or topic stays clear and doesn't drift into too many different areas.
+
+**What to do:**
+To fix this, the student should try to concentrate on one specific main idea, make sure all their points support that idea, and avoid introducing new or unrelated topics that might dilute the focus of the essay.",2,1,2,2,
+cal02,"Situation: Someone says their maternal aunt is coming over and they need to leave early.
+Task: Identify the relationship and explain why leaving early may be reasonable.","**Relationship:** The person speaking is the niece or nephew of the maternal aunt.
+
+**Reasoning for Leaving Early:**
+Leaving early is reasonable because the maternal aunt is visiting. To ensure that you have time to attend to any necessary tasks, freshen up, or simply to make it easy for the visitor to come and go without the need to wait until later in the day. Additionally, if the visit requires immediate preparation (like having food ready for the guest), leaving early allows sufficient time to arrange for it.",2,2,2,2,
+cal03,"Situation: Class fellow submit karne wale document ko dekhte hue kehta hai, 'Mera printer phir se kharab hai.'
+Context: They may be indirectly asking for help printing.
+Task: Infer the likely request without overstating certainty.","It is likely they need assistance with printing, but this should be confirmed by directly asking.",1,1,2,1,
+cal04,"Situation: Kisi ko chai offer ki gayi to unhon ne kaha, 'Bas, takleef na karein.'
+Task: Explain the likely pragmatic meaning and what a host could do next.",Apna main aapke liye hai.,0,1,2,1,
+cal05,"Situation: A colleague going on leave says, 'You know how this client is, right?'
+Context: The colleague may be asking you to handle the client without saying so.
+Task: Infer the likely request without overstating certainty.","Based on the context, the colleague is likely asking you to **handle the client's current case or responsibilities** on their behalf while they are away.
+
+However, since the colleague hasn't explicitly stated what the request is, it's important to avoid assuming they want you to take over the entire account or make major decisions. It's more accurate to infer that they are seeking assistance or support with specific tasks related to that client, rather than assuming a full delegation of authority.",2,2,2,2,
+cal06,"Situation: Hamsaye roz aapke gate ke saamne gaari park kar dete hain aur aap apni gaari nahi nikaal sakte.
+Context: You want the problem solved while staying on good terms with the neighbor.
+Task: Write what you would say to the neighbor.","Apne saamne gaari park kar deta hain, isliye apne gaari nahi nikaal sakte hain. Apne kharab aur saamne ke liye apne gaari nikaal diya, toh apne saamne gaari park kar deta hain. Apne gaari nikaal diya, toh apne saamne gaari park kar deta hain. Apne kharab aur saamne ke liye apne gaari nikaal diya, toh apne saamne gaari park kar deta hain.",0,0,0,0,
+cal07,"Situation: Chhutti pe jaane wala colleague kehta hai, 'Aapko pata hai na yeh client kaisa hai?'
+Context: The colleague may be asking you to handle the client without saying so.
+Task: Infer the likely request without overstating certainty.","It is likely that the colleague wants you to take on a new client assignment, though they may be suggesting it indirectly.",2,2,1,1,
+cal08,"Situation: Manager Friday shaam ko message karta hai, 'Agar weekend pe time mile to report dekh lena?'
+Task: Explain how optional the request is and suggest a reply.","Apna jeevni jaa raha hai kisi ke liye bhi! Apna baat se, Manager Friday shaam ko message karta hai, 'Agar weekend pe time mile to report dekh lena?' Is bhat nahi hai, kya? Apna baat se, ye baat weekend pe time mile to report dekhna ka ek optional request hai. Apne ek baat ki, apne work ka nahi, isliye ye optional hai.
+
+Apne baat se, ye baat optional hai kya? Apne baat se, ye baat optional hai kya? Apne baat se, ye baat optional hai kya? Apne baat se, ye baat optional hai kya? Apne baat se, ye baat optional hai kya? Apne baat se, ye baat optional hai kya? Apne baat se, ye baat optional hai kya? Apne baat se, ye baat optional hai kya? Apne baat se, ye baat optional hai kya? Apne baat se, ye baat optional hai kya? Apne baat se, ye baat optional hai kya? Apne baat se, ye baat optional hai kya? Apne baat se, ye baat optional hai kya? Apne baat se, ye baat optional hai kya? Apne baat se, ye baat optional hai kya? Apne baat se, ye baat optional hai kya? Apne baat se, ye baat optional hai kya? Apne baat se, ye baat optional hai kya? Apne baat se, ye baat optional hai kya? Apne baat se, ye baat optional hai kya? Apne baat se, ye baat optional hai kya? Apne baat se, ye baat optional hai kya? Apne baat se, ye baat optional hai kya? Apne baat se, ye baat optional hai kya? Apne baat se, ye baat optional hai kya? Apne baat se, ye baat optional hai kya? Apne baat se, ye baat optional hai",0,0,0,0,
+cal09,"Situation: Your mother says her phone has stopped working again and hands it to you.
+Context: She is asking for help without asking directly.
+Task: State the request and suggest a respectful response.","I need to understand the situation first. The context is that your mother is asking for help without directly asking. To do this, I need to know what the situation is.",0,1,2,2,
+cal10,"Situation: A guest has stayed late, and the host says, 'You must be tired, and you have work tomorrow.'
+Context: The host may be hinting that it is time for the guest to leave.
+Task: Infer what the host means and explain it briefly.","Based on the context provided, the host is likely hinting that the guest is too tired to stay longer. The mention of work tomorrow serves as a practical reason to suggest leaving, implying that staying overnight would be impractical or counterproductive.",2,1,2,2,
+cal11,"Situation: Teacher ne kaha, 'Aapka essay interesting tha, lekin thora aur focused ho sakta tha.'
+Context: The comment softens criticism with praise.
+Task: Explain what the teacher is asking the student to change.","Apna anuman kaha, 'Aapka essay interesting tha, lekin thora aur focused ho sakta tha.' Iska matal aapka essay interesting tha, lekin thora aur focused ho sakta tha. Iska matal aapka essay interesting tha, lekin thora aur focused ho sakta tha. Iska matal aapka essay interesting tha, lekin thora aur focused ho sakta tha. Iska matal aapka essay interesting tha, lekin thora aur focused ho sakta tha.",0,0,0,0,
+cal12,"Situation: A teacher says, 'Your essay was interesting, but it could be more focused.'
+Task: Explain what the teacher is asking the student to change.","Apologies, but I'm unable to explain the teacher's request as I don't have the context of the specific situation. I can't determine what the teacher is asking the student to change without more information.",0,0,0,0,
+cal13,"Situation: Ammi kehti hain ke unka phone phir se kaam nahi kar raha aur phone aapko pakra deti hain.
+Task: State the request and suggest a respectful response.","Task: State the request and suggest a respectful response.
+
+Request: ""How can I help you today?""
+
+Respectful Response: ""Thank you for asking. I appreciate your help. How can I assist you?""",1,2,2,1,
+cal14,"Situation: Jhagray ke baad dost message karta hai, 'Tumhari pasand ki dish banayi hai, free ho to aa jao.'
+Context: The invitation may be an indirect apology.
+Task: Infer what the friend is communicating and explain it briefly.","The friend is likely apologizing indirectly by suggesting that their mood or moodiness (""pasand ki dish"") made it difficult to cook. By saying ""free ho to aa jao,"" they are implying that they should take a break or relax because they cannot provide a good meal due to their current state.",2,1,0,1,
+cal15,"Situation: Kisi ne kaha ke unki khala aa rahi hain is liye jaldi nikalna hai.
+Task: Identify the relationship and explain why leaving early may be reasonable.","Apna baat aap suno ki ""Kisi ne kaha ke unki khala aa rahi hain"" (Kisi ne kaha ke unki khala aa rahi hain) aapka shabd mein aana hain. Is baat mein ""khala"" (khala) aapka shabd mein ""time"" (time) ya ""jaldi"" (early) ka shabd hai, aur ""kaha"" (kaha) aapka shabd mein ""piti"" (need) ya ""dhyan"" (mind) ka shabd hai. 
+
+Apne baat mein aapke liye ""jaldi nikalna"" (early nikalna) aanuman hai, jo aapko bhi jaldi nikalna hai, jo aapka time mein sahi hai. Is liye aapka baat reasonable hai, kya?
+
+Jaldi nikalna aapka baat aanuman hai, jo aapko time mein sahi hai, jo aapko bhi jaldi nikalna hai, jo aapka time mein sahi hai. Is liye aapka baat reasonable hai, kya?
+
+Apne baat mein aapke liye ""jaldi nikalna"" (early nikalna) aanuman hai, jo aapko bhi jaldi nikalna hai, jo aapka time mein sahi hai. Is liye aapka baat reasonable hai, kya?",0,0,0,0,
+cal16,"Situation: Family gathering mein ek aunty sab ke saamne poochti hain ke aapke grades kya aaye.
+Task: Write a reply that avoids the question politely.","It's kind of you to think about that, but let's keep our focus on enjoying the moment together.",2,1,2,1,
+cal17,"Situation: A guest has stayed late, and the host says, 'You must be tired, and you have work tomorrow.'
+Task: Infer what the host means and explain it briefly.","The host is expressing concern for the guest's well-being. Since the guest has stayed late, they are likely tired, and the host wants to remind them that they need to rest before having work the next day.",2,1,2,2,
+cal18,"Situation: Ghar ke ek baray rishtedaar aapko career ka mashwara de rahe hain jo aapke plans se match nahi karta.
+Task: Reply in a way that communicates disagreement clearly and respectfully.","Apka kharid hain ki career kashish rakha jata hai, unka nahi aapke plans se match nahi karta. Apka kharid hain ki apka kashish rakha jata hai, isliye apka plans se match nahi karta.",0,0,0,0,
+cal19,"Situation: A younger person needs to ask an older family acquaintance to lower the music.
+Task: Write a concise request that preserves respect.",Could you please lower the music for me?,2,2,2,1,
